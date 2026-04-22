@@ -1,0 +1,67 @@
+# ============================================================
+# OrdenarisRiskEngine — .gitignore
+# ============================================================
+
+# --- Compilados Maven ---
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# --- Base de datos SQLite (se genera automáticamente al arrancar) ---
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# --- IDE: IntelliJ IDEA ---
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# --- IDE: Eclipse ---
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# --- IDE: Visual Studio Code ---
+.vscode/
+!.vscode/extensions.json
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+._*
+
+# --- Windows ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Logs ---
+*.log
+logs/
+spring.log
+
+# --- Archivos temporales Java ---
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# --- Archivos de entorno y secretos ---
+.env
+.env.local
+application-local.properties
+application-secret.properties
